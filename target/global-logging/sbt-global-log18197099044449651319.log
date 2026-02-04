@@ -1,0 +1,22 @@
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(test, Some(e4892850-757a-44e6-98a8-98bb3e4ea011), Some(CommandSource(console0)))[0m
+[0m[[0m[0mdebug[0m] [0m[0mEvaluating tasks: Test / test[0m
+[0m[[0m[0mdebug[0m] [0m[0mRunning task... Cancel: Signal, check cycles: false, forcegc: true[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mfp3tests:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX01 - append[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX02 - flatten[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX03 - find[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX04 - delete1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX05 - delete2[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX06 - delete3[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX07 - removeDupes1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX08 - removeDupes2[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX09 - splitAt[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX10 - allDistinct[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- BONUS EXERCISE - parallelMap[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mRun completed in 399 milliseconds.[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTotal number of tests run: 11[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mSuites: completed 1, aborted 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTests: succeeded 11, failed 0, canceled 0, ignored 0, pending 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mAll tests passed.[0m[0m
+[0m[[0m[32msuccess[0m] [0m[0mTotal time: 2 s, completed Feb 4, 2026, 2:24:16 PM[0m
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(shell, None, None)[0m

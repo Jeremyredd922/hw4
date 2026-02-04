@@ -1,0 +1,20 @@
+[0m[[0m[0mdebug[0m] [0m[0mRunning TaskDef(fp3tests, org.scalatest.tools.Framework$$anon$1@47e13d4f, false, [SuiteSelector])[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mfp3tests:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX01 - append[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX02 - flatten[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX03 - find[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX04 - delete1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX05 - delete2[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX06 - delete3[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX07 - removeDupes1[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX08 - removeDupes2[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX09 - splitAt[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- EX10 - allDistinct[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- BONUS EXERCISE - parallelMap[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mRun completed in 399 milliseconds.[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTotal number of tests run: 11[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mSuites: completed 1, aborted 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTests: succeeded 11, failed 0, canceled 0, ignored 0, pending 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mAll tests passed.[0m[0m
+[0m[[0m[0mdebug[0m] [0m[0mPassed tests:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	fp3tests[0m

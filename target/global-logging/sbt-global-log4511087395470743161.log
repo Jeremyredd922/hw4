@@ -1,0 +1,90 @@
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(test, Some(1e6b2949-8958-4c00-bd84-50b986eb9435), Some(CommandSource(console0)))[0m
+[0m[[0m[0mdebug[0m] [0m[0mEvaluating tasks: Test / test[0m
+[0m[[0m[0mdebug[0m] [0m[0mRunning task... Cancel: Signal, check cycles: false, forcegc: true[0m
+[0m[[0m[0minfo[0m] [0m[0mcompiling 2 Scala sources to C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\target\scala-3.3.6\classes ...[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:113:11 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m113 |[0m        [33mif[0m (p(head)) head[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m           ^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mThis construct is not allowed under -new-syntax.[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mThis construct can be rewritten automatically under -rewrite -source 3.0-migration -new-syntax.[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:136:11 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m136 |[0m        [33mif[0m (head == x) delete1(x, tail)[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m           ^^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mThis construct is not allowed under -new-syntax.[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mThis construct can be rewritten automatically under -rewrite -source 3.0-migration -new-syntax.[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:192:15 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m192 |[0m            [33mif[0m (head == nextHead) removeDupes1(tail)[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m               ^^^^^^^^^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mThis construct is not allowed under -new-syntax.[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mThis construct can be rewritten automatically under -rewrite -source 3.0-migration -new-syntax.[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:219:13 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m219 |[0m          [33mif[0m (head == current) helper(tail, count + [31m1[0m, current, acc)[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m             ^^^^^^^^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mThis construct is not allowed under -new-syntax.[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mThis construct can be rewritten automatically under -rewrite -source 3.0-migration -new-syntax.[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:297:11 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m297 |[0m        [33mif[0m (tail.contains(head)) [31mfalse[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m           ^^^^^^^^^^^^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mThis construct is not allowed under -new-syntax.[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mThis construct can be rewritten automatically under -rewrite -source 3.0-migration -new-syntax.[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E018] Syntax Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:319:78 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m319 |[0m  [33mdef[0m [36mparallelMap[0m([36mxs[0m: [35mList[0m[[35mInt[0m], [36mf[0m: [35mInt[0m=>[35mInt[0m): ([35mList[0m[[35mInt[0m], [35mList[0m[([35mInt[0m, [35mInt[0m)]) =[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m                                                                              ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m                                  expression expected but [31mimport[0m found[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:340:2 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m340 |[0m  end parallelMap[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m  ^^^^^^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m  misaligned end marker[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:341:0 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m341 |[0mend fp3[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mduplicate end marker[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E040] Syntax Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:342:0 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m342 |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m'}' expected, but eof found[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E008] Not Found Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:198:58 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m198 |[0m      xs.zip(xs.drop([31m1[0m)).forall { [33mcase[0m (a, b) => a != b } ==> (result == xs)[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m      value ==> is not a member of Boolean - did you mean Boolean.==?[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E008] Not Found Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:334:20 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m334 |[0m    [33mval[0m [36mresult[0m = xs.par.map { [36me[0m =>[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m                 ^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mvalue par is not a member of List[X], but could be made available as an extension method.[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0mOne of the following imports might fix the problem:[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m  import scala.collection.parallel.CollectionConverters.ImmutableSeqIsParallelizable[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m  import scala.collection.parallel.CollectionConverters.ImmutableIterableIsParallelizable[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m  import scala.collection.parallel.CollectionConverters.seqIsParallelizable[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m  import scala.collection.parallel.CollectionConverters.IterableIsParallelizable[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E007] Type Mismatch Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:341:7 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m341 |[0mend fp3[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m       ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m       Found:    Unit[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m       Required: List[X][0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:213:2 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m213 |[0m  [33mdef[0m [36mremoveDupes2[0m[[35mX[0m]([36mxs[0m: [35mList[0m[[35mX[0m]): [35mList[0m[([35mInt[0m, [35mX[0m)] = {[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m  ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m  Line is indented too far to the left, or a `}` is missing[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:264:2 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m264 |[0m  [33mdef[0m [36msplitAt[0m[[35mX[0m]([36mn[0m: [35mInt[0m, [36mxs[0m: [35mList[0m[[35mX[0m]): ([35mList[0m[[35mX[0m], [35mList[0m[[35mX[0m]) = {[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m  ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m  Line is indented too far to the left, or a `}` is missing[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:292:2 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m292 |[0m  [33mdef[0m [36mallDistinct[0m([36mxs[0m: [35mList[0m[[35mInt[0m]): [35mBoolean[0m = {[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m  ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m  Line is indented too far to the left, or a `}` is missing[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- Error: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala:319:2 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m319 |[0m  [33mdef[0m [36mparallelMap[0m([36mxs[0m: [35mList[0m[[35mInt[0m], [36mf[0m: [35mInt[0m=>[35mInt[0m): ([35mList[0m[[35mInt[0m], [35mList[0m[([35mInt[0m, [35mInt[0m)]) =[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m  ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m  Line is indented too far to the left, or a `}` is missing[0m
+[0m[[0m[31merror[0m] [0m[0m16 errors found[0m
+[0m[[0m[31merror[0m] [0m[0m(Compile / [31mcompileIncremental[0m) Compilation failed[0m
+[0m[[0m[31merror[0m] [0m[0mTotal time: 5 s, completed Feb 4, 2026, 2:18:21 PM[0m
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(shell, None, None)[0m
