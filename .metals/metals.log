@@ -537,3 +537,7 @@ WARNING: Unmatched cancel notification for request id 12
 2026.02.04 14:27:13 INFO  no build target found for C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala. Using presentation compiler with project's scala-library version: 3.3.7
 2026.02.04 14:27:16 INFO  no build target found for C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala. Using presentation compiler with project's scala-library version: 3.3.7
 2026.02.04 14:27:20 INFO  no build target found for C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.02.04 14:27:55 WARN  no build target for: C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala
+2026.02.04 14:27:55 INFO  no build target found for C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.02.04 14:27:55 INFO  no build target found for C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.02.04 14:27:59 INFO  no build target found for C:\Users\mlbpi\OneDrive\Documents\DePaul\ProgrammingConcepts\hw4\src\main\scala\hw4-fp3.scala. Using presentation compiler with project's scala-library version: 3.3.7
